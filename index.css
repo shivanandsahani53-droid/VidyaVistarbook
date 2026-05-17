@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --color-brand-blue: #0B1F5E;
+  --color-brand-blue-light: #162C7A;
+  --color-brand-blue-dark: #051036;
+  
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-light: #F1D570;
+  --color-brand-gold-dark: #A68523;
+
+  --color-brand-gray: #F5F5F5;
+  --color-brand-gray-dark: #E0E0E0;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-[0_8px_32px_0_rgba(11,31,94,0.1)];
+  }
+  .glass-dark {
+    @apply bg-brand-blue/80 backdrop-blur-md border border-white/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.3)];
+  }
+  .gold-gradient {
+    @apply bg-gradient-to-r from-brand-gold-dark via-brand-gold to-brand-gold-light;
+  }
+  .gold-text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-gold-dark via-brand-gold to-brand-gold-light;
+  }
+}
+
+html, body {
+  @apply bg-brand-gray text-slate-800 font-sans antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-serif;
+}

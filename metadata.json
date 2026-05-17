@@ -1,0 +1,8 @@
+{
+  "name": "VidyaVistar Book Supply",
+  "description": "Premium ecommerce platform for new and old books, school supplies, and competitive exams with multi-language support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
